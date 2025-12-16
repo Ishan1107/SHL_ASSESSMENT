@@ -1,0 +1,65 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+venv/
+newvenv/
+ENV/
+env/
+
+# =====================
+# Playwright
+# =====================
+.playwright/
+playwright-report/
+test-results/
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# Data / Outputs
+# =====================
+backend/data/
+*.parquet
+*.pkl
+shl_individual_test_solutions.csv
+
+# =====================
+# ML / Vector DB
+# =====================
+faiss_index*
+faiss_db/
+chroma/
+chromadb/
+*.db
+
+# =====================
+# IDE
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# Node (if any)
+# =====================
+node_modules/
